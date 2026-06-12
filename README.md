@@ -1,0 +1,2 @@
+# MAHDJAH
+Script for game
